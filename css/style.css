@@ -30,6 +30,8 @@ a:focus-visible{outline:3px solid var(--zboze);outline-offset:4px;border-radius:
 .menu a{text-decoration:none;padding:6px 0}
 .menu a:hover{text-decoration:underline}
 .menu .ja{font-weight:700;margin-right:auto}
+.menu .jezyk{border:1px solid #6d7a94;border-radius:6px;padding:5px 12px}
+.menu .jezyk:hover{border-color:#fff;text-decoration:none}
 .start-tekst{margin-block:auto;padding-block:48px}
 .start-tekst p{color:var(--jasny);font-size:1.25rem;margin-top:28px;max-width:34em}
 .start-foto{width:100%;height:100%;object-fit:cover;object-position:46% 40%}
@@ -89,7 +91,9 @@ a:focus-visible{outline:3px solid var(--zboze);outline-offset:4px;border-radius:
   .start{grid-template-columns:1fr;min-height:0}
   .start-lewa{padding:18px 20px 44px}
   .start-tekst{padding-block:56px 0}
+  .menu{gap:8px 18px}
   .menu .ja{flex-basis:100%}
+  .menu .jezyk{margin-left:auto}
   .start-foto{aspect-ratio:1/1;height:auto}
   .vitra .pas,.salvora .opis,.praca,.praca:nth-of-type(even),.grupa,.ja-sekcja .pas{grid-template-columns:minmax(0,1fr);gap:28px}
   .vitra .pas{padding-block:80px 100px;gap:44px}
