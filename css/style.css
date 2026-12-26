@@ -1,376 +1,104 @@
-/*! HTML5 Boilerplate v9.0.1 | MIT License | https://html5boilerplate.com/ */
+/* Kolory wzięte ze zdjęcia: wieczorne niebo i zboże. */
+@font-face{font-family:Bricolage;font-weight:700;font-display:swap;src:url(../fonts/bricolage-grotesque-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Bricolage;font-weight:700;font-display:swap;src:url(../fonts/bricolage-grotesque-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-ext-400-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Atkinson;font-weight:400;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-ext-700-normal.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:Atkinson;font-weight:700;font-display:swap;src:url(../fonts/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F}
 
-/* main.css 3.0.0 | MIT License | https://github.com/h5bp/main.css#readme */
-/*
- * What follows is the result of much research on cross-browser styling.
- * Credit left inline and big thanks to Nicolas Gallagher, Jonathan Neal,
- * Kroc Camen, and the H5BP dev community and team.
- */
+:root{--noc:#131b2b;--noc2:#1d2840;--niebo:#e8ecf2;--zboze:#e3b155;--tekst:#1a2233;--cichy:#50596b;--jasny:#c3cbda;--linia:#c5cdd9}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--niebo);color:var(--tekst);font:1.125rem/1.6 Atkinson,Verdana,sans-serif}
+h1,h2,h3{font-family:Bricolage,Atkinson,sans-serif;font-weight:700;line-height:1.08;letter-spacing:-.02em;margin:0;text-wrap:balance}
+h1{font-size:clamp(2.6rem,5.4vw,4.9rem)}
+h2{font-size:clamp(2rem,4vw,3.3rem)}
+h3{font-size:1.45rem;line-height:1.2}
+p{margin:0;max-width:60ch}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit;text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:3px solid var(--zboze);outline-offset:4px;border-radius:2px}
+.pas{width:min(1160px,100% - 48px);margin-inline:auto}
+.skok{position:absolute;left:-999px}
+.skok:focus{left:16px;top:16px;background:#fff;color:var(--tekst);padding:10px 16px;z-index:9}
 
-/* ==========================================================================
-   Base styles: opinionated defaults
-   ========================================================================== */
+/* Początek */
+.start{background:var(--noc);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,46%);min-height:min(860px,100svh)}
+.start-lewa{display:flex;flex-direction:column;padding:28px 56px 56px max(24px,calc((100vw - 1160px)/2))}
+.menu{display:flex;flex-wrap:wrap;gap:8px 28px;font-size:1rem}
+.menu a{text-decoration:none;padding:6px 0}
+.menu a:hover{text-decoration:underline}
+.menu .ja{font-weight:700;margin-right:auto}
+.start-tekst{margin-block:auto;padding-block:48px}
+.start-tekst p{color:var(--jasny);font-size:1.25rem;margin-top:28px;max-width:34em}
+.start-foto{width:100%;height:100%;object-fit:cover;object-position:46% 40%}
+.guzik{display:inline-block;margin-top:36px;background:var(--zboze);color:var(--noc);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:6px}
+.guzik:hover{background:#f0c26b}
 
-html {
-  color: #222;
-  font-size: 1em;
-  line-height: 1.4;
+/* Vitranight */
+.vitra{background:#0f1433;color:#fff;overflow:hidden}
+.vitra .pas{display:grid;grid-template-columns:5fr 7fr;gap:64px;align-items:center;padding-block:112px}
+.opis p+p,.opis h2+p,.opis h3+p{margin-top:18px}
+.stan{font-weight:700;color:var(--cichy);font-size:1rem;margin-bottom:12px}
+.vitra .stan,.salvora .stan{color:var(--zboze)}
+.vitra p,.salvora p{color:var(--jasny)}
+.opis .z{font-size:1rem}
+.telefony{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center}
+.telefony img{border-radius:16px;width:100%}
+.telefony img:nth-child(2){transform:translateY(36px)}
+.telefony img:nth-child(3){transform:translateY(-12px)}
+
+/* Salvora */
+.salvora{background:#0b1d2e;color:#fff;padding-block:104px}
+.salvora img{width:100%;border-radius:10px}
+.salvora .opis{display:grid;grid-template-columns:5fr 7fr;gap:24px 64px;margin-top:44px;align-items:start}
+
+/* Działające strony */
+.dziala{padding-block:120px 40px}
+.dziala>.pas>p{margin-top:18px;color:var(--cichy)}
+.praca{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center;margin-top:88px}
+.praca:nth-of-type(even){grid-template-columns:5fr 7fr}
+.praca:nth-of-type(even) .kadr{order:2}
+.kadr img{border-radius:8px;box-shadow:0 18px 44px -18px #131b2b66}
+.praca h3{font-size:2rem}
+.praca .link{display:inline-block;margin-top:20px;font-weight:700}
+.z{color:var(--cichy)}
+
+/* Listy */
+.reszta{padding-block:104px}
+.grupa{display:grid;grid-template-columns:4fr 8fr;gap:24px 56px;padding-block:52px;border-top:2px solid var(--tekst)}
+.grupa h2{font-size:1.9rem}
+.grupa ul{list-style:none;margin:0;padding:0}
+.grupa li{padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid var(--linia)}
+.grupa li:last-child{border:0;margin:0;padding:0}
+.grupa h3+p{margin-top:6px}
+.grupa .z{font-size:1rem;margin-top:6px}
+
+/* O mnie i kontakt */
+.ja-sekcja{background:#fff;padding-block:112px}
+.ja-sekcja .pas{display:grid;grid-template-columns:4fr 8fr;gap:32px 56px}
+.ja-sekcja p+p{margin-top:20px}
+.kontakt{background:var(--noc);color:#fff;padding-block:104px 40px}
+.kontakt p{color:var(--jasny);margin-top:18px}
+.stopka{display:flex;flex-wrap:wrap;gap:8px 28px;margin-top:88px;font-size:1rem;color:var(--jasny)}
+.stopka span{margin-right:auto}
+
+@media(max-width:820px){
+  .pas{width:calc(100% - 40px)}
+  .start{grid-template-columns:1fr;min-height:0}
+  .start-lewa{padding:18px 20px 44px}
+  .start-tekst{padding-block:56px 0}
+  .menu .ja{flex-basis:100%}
+  .start-foto{aspect-ratio:1/1;height:auto}
+  .vitra .pas,.salvora .opis,.praca,.praca:nth-of-type(even),.grupa,.ja-sekcja .pas{grid-template-columns:minmax(0,1fr);gap:28px}
+  .vitra .pas{padding-block:80px 100px;gap:44px}
+  .telefony{gap:10px}
+  .telefony img{border-radius:9px}
+  .praca{margin-top:64px}
+  .praca:nth-of-type(even) .kadr{order:0}
+  .salvora,.ja-sekcja,.reszta{padding-block:76px}
+  .dziala{padding-block:84px 8px}
+  .grupa{padding-block:40px}
 }
-
-/*
- * Remove text-shadow in selection highlight:
- * https://twitter.com/miketaylr/status/12228805301
- *
- * Customize the background color to match your design.
- */
-
-::-moz-selection {
-  background: #b3d4fc;
-  text-shadow: none;
-}
-
-::selection {
-  background: #b3d4fc;
-  text-shadow: none;
-}
-
-/*
- * A better looking default horizontal rule
- */
-
-hr {
-  display: block;
-  height: 1px;
-  border: 0;
-  border-top: 1px solid #ccc;
-  margin: 1em 0;
-  padding: 0;
-}
-
-/*
- * Remove the gap between audio, canvas, iframes,
- * images, videos and the bottom of their containers:
- * https://github.com/h5bp/html5-boilerplate/issues/440
- */
-
-audio,
-canvas,
-iframe,
-img,
-svg,
-video {
-  vertical-align: middle;
-}
-
-/*
- * Remove default fieldset styles.
- */
-
-fieldset {
-  border: 0;
-  margin: 0;
-  padding: 0;
-}
-
-/*
- * Allow only vertical resizing of textareas.
- */
-
-textarea {
-  resize: vertical;
-}
-
-/* ==========================================================================
-   Author's custom styles
-   ========================================================================== */
-
-html {
-  scroll-behavior: smooth;
-}
-.kolor-tla {background-color: black}
-
-.navbar {
-  background-color: #222222;
-  position: sticky;
-  top: 0;
-  width: 100%;
-  z-index: 1000;
-}
-.navbar ul {
-  list-style-type: none;
-  margin: 0;
-  padding: 0;
-  display: flex;
-  justify-content: right;
-}
-.navbar li a {
-  display: block;
-  color: white;
-  text-align: center;
-  padding: 14px 20px;
-  text-decoration: none;
-  transition: background-color 0.3s;
-  font-family: sans-serif;
-}
-.kontener-powitalny {
-  max-width: 700px;
-  margin: 50px auto;
-  text-align: center;
-  font-family: sans-serif;
-  color: white;
-}
-.zdjecie-moje {
-  width: 50%;
-  height: auto;
-  border-radius: 50px;
-}
-
-.zdjecie-hobby {
-  width: 40%;
-  height: auto;
-  border-radius: 100px;
-}
-.kontener-hobby {
-  color: white;
-  font-family: sans-serif;
-  display: flex;
-  justify-content: center;
-  gap: 40px;
-  padding: 20px;
-}
-.hobby-item {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-}
-
-.kontener-opisu {
-  color: white;
-  max-width: 900px;
-  margin: 40px auto;
-  font-family: "sans-serif";
-}
-.kontener-zdjec {
-  display: flex;
-  justify-content: center;
-  gap: 20px;
-}
-
-.stopka {
-  background-color: #111111;
-  padding: 30px;
-  margin-top: 80px;
-  border-top: 1px solid #222;
-}
-.stopka-kontent {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 15px;
-  font-family: sans-serif;
-  color: #777777;
-  font-size: 0.9rem;
-}
-.social-links {
-  display: flex;
-  gap: 20px;
-}
-.github-link, .youtube-link, .tiktok-link, .linkedin-link {
-  color: white;
-  font-size: 2.5rem;
-  transition: transform 0.3s, color 0.3s;
-  text-decoration: none;
-}
-.github-link:hover {
-  color: #007bff;
-  transform: scale(1.1);
-}
-.youtube-link:hover {
-  color: #ff0000;
-  transform: scale(1.1);
-}
-.tiktok-link:hover {
-  color: #fe2c55;
-  transform: scale(1.1);
-}
-.linkedin-link:hover {
-  color: #0077b5;
-  transform: scale(1.1);
-}
-
-
-
-/* ==========================================================================
-   STYLE DLA TELEFONÓW (Ekrany mniejsze niż 768px)
-   ==========================================================================
- */
-@media (max-width: 768px) {
-  .kontener-hobby {
-  flex-direction: column;
-  }
-  .navbar li a{
-    font-size: 0.7rem;
-    padding: 12px 15px;
-  }
-}
-/* ==========================================================================
-   Helper classes
-   ========================================================================== */
-
-/*
- * Hide visually and from screen readers
- */
-
-.hidden,
-[hidden] {
-  display: none !important;
-}
-
-/*
- * Hide only visually, but have it available for screen readers:
- * https://snook.ca/archives/html_and_css/hiding-content-for-accessibility
- *
- * 1. For long content, line feeds are not interpreted as spaces and small width
- *    causes content to wrap 1 word per line:
- *    https://medium.com/@jessebeach/beware-smushed-off-screen-accessible-text-5952a4c2cbfe
- */
-
-.visually-hidden {
-  border: 0;
-  clip: rect(0, 0, 0, 0);
-  height: 1px;
-  margin: -1px;
-  overflow: hidden;
-  padding: 0;
-  position: absolute;
-  white-space: nowrap;
-  width: 1px;
-  /* 1 */
-}
-
-/*
- * Extends the .visually-hidden class to allow the element
- * to be focusable when navigated to via the keyboard:
- * https://www.drupal.org/node/897638
- */
-
-.visually-hidden.focusable:active,
-.visually-hidden.focusable:focus {
-  clip: auto;
-  height: auto;
-  margin: 0;
-  overflow: visible;
-  position: static;
-  white-space: inherit;
-  width: auto;
-}
-
-/*
- * Hide visually and from screen readers, but maintain layout
- */
-
-.invisible {
-  visibility: hidden;
-}
-
-/*
- * Clearfix: contain floats
- *
- * The use of `table` rather than `block` is only necessary if using
- * `::before` to contain the top-margins of child elements.
- */
-
-.clearfix::before,
-.clearfix::after {
-  content: "";
-  display: table;
-}
-
-.clearfix::after {
-  clear: both;
-}
-
-/* ==========================================================================
-   EXAMPLE Media Queries for Responsive Design.
-   These examples override the primary ('mobile first') styles.
-   Modify as content requires.
-   ========================================================================== */
-
-@media only screen and (min-width: 35em) {
-  /* Style adjustments for viewports that meet the condition */
-}
-
-@media print,
-  (-webkit-min-device-pixel-ratio: 1.25),
-  (min-resolution: 1.25dppx),
-  (min-resolution: 120dpi) {
-  /* Style adjustments for high resolution devices */
-}
-
-/* ==========================================================================
-   Print styles.
-   Inlined to avoid the additional HTTP request:
-   https://www.phpied.com/delay-loading-your-print-css/
-   ========================================================================== */
-
-@media print {
-  *,
-  *::before,
-  *::after {
-    background: #fff !important;
-    color: #000 !important;
-    /* Black prints faster */
-    box-shadow: none !important;
-    text-shadow: none !important;
-  }
-
-  a,
-  a:visited {
-    text-decoration: underline;
-  }
-
-  a[href]::after {
-    content: " (" attr(href) ")";
-  }
-
-  abbr[title]::after {
-    content: " (" attr(title) ")";
-  }
-
-  /*
-   * Don't show links that are fragment identifiers,
-   * or use the `javascript:` pseudo protocol
-   */
-  a[href^="#"]::after,
-  a[href^="javascript:"]::after {
-    content: "";
-  }
-
-  pre {
-    white-space: pre-wrap !important;
-  }
-
-  pre,
-  blockquote {
-    border: 1px solid #999;
-    page-break-inside: avoid;
-  }
-
-  tr,
-  img {
-    page-break-inside: avoid;
-  }
-
-  p,
-  h2,
-  h3 {
-    orphans: 3;
-    widows: 3;
-  }
-
-  h2,
-  h3 {
-    page-break-after: avoid;
-  }
-}
-
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}

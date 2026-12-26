@@ -1,83 +1,159 @@
 <!DOCTYPE html>
 <html lang="pl">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1.0">
-  <title>Autobiografia</title>
-  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon.png">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Paweł Łapiński: gry, aplikacje i strony internetowe</title>
+  <meta name="description" content="Projekty Pawła Łapińskiego, studenta informatyki: gry mobilne Vitranight i Salvora, bot BrawlManager, strony internetowe i aplikacje.">
+  <meta property="og:title" content="Paweł Łapiński: gry, aplikacje i strony internetowe">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://xpawelek06.github.io/">
+  <meta name="theme-color" content="#131b2b">
+  <link rel="icon" type="image/svg+xml" href="images/ikona.svg">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body class="kolor-tla">
-<nav class="navbar">
-  <ul>
-    <li><a href="#home">Home</a></li>
-    <li><a href="#hobby">Hobby</a></li>
-    <li><a href="dzialalnosc.html">Działalność</a></li>
-    <li><a href="#o-mnie">O mnie</a></li>
-  </ul>
-</nav>
+<body>
+<a class="skok" href="#projekty">Przejdź do projektów</a>
+<header class="start">
+  <div class="start-lewa">
+    <nav class="menu" aria-label="Główne">
+      <a class="ja" href="/">Paweł Łapiński</a>
+      <a href="#projekty">Projekty</a>
+      <a href="#o-mnie">O mnie</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div class="start-tekst">
+      <h1>Robię gry, aplikacje i strony internetowe.</h1>
+      <p>Jestem Paweł, studiuję informatykę na Politechnice Białostockiej. Po zajęciach buduję własne projekty, od pomysłu do działającej wersji.</p>
+      <a class="guzik" href="https://www.linkedin.com/in/pawe%C5%82-%C5%82api%C5%84ski-a12720413/">Napisz do mnie na LinkedInie</a>
+    </div>
+  </div>
+  <img class="start-foto" src="images/pawel.webp" width="1376" height="1378" alt="Paweł stoi tyłem w polu zboża i patrzy w stronę lasu pod wieczornym niebem">
+</header>
 
-<section id="home">
-  <div class="kontener-powitalny">
-    <h1>Cześć, nazywam się Paweł Łapiński</h1>
-    <img alt src="images/autobiografia.jpg" class="zdjecie-moje">
+<main id="projekty">
+  <section class="vitra">
+    <div class="pas">
+      <div class="opis">
+        <p class="stan">Przygotowuję do wydania w Google Play</p>
+        <h2>Vitranight</h2>
+        <p>Gra logiczna o witrażach. Układasz kolorowe szkiełka na planszy 8 × 8, a dobrze dobrane kolory dają światło. Światło odnawia okna i budzi ciemne miasteczko.</p>
+        <p class="z">Phaser, TypeScript, Capacitor. Android.</p>
+      </div>
+      <div class="telefony">
+        <img src="images/projekty/vitranight-tytul.webp" alt="Ekran tytułowy gry Vitranight z witrażową rozetą nad nocnym miasteczkiem" width="560" height="1120" loading="lazy">
+        <img src="images/projekty/vitranight-gra.webp" alt="Plansza Vitranight z ułożoną linią czerwonych i zielonych szkiełek" width="560" height="1212" loading="lazy">
+        <img src="images/projekty/vitranight-witraz.webp" alt="Odnowiony witraż z ptakiem i napis Okno świeci" width="560" height="1212" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="salvora">
+    <div class="pas">
+      <img src="images/projekty/salvora.webp" alt="Bitwa w grze Salvora: na planszy tonie trafiona korweta" width="1280" height="720" loading="lazy">
+      <div class="opis">
+        <div><p class="stan">W budowie</p><h2>Salvora</h2></div>
+        <div>
+          <p>Gra w statki, w której sam wybierasz flotę, wielkość planszy i zasady, a nawet rysujesz własne kształty okrętów. Można grać z komputerem na trzech poziomach albo we dwoje na jednym telefonie. Teraz powstaje kampania na wyspach.</p>
+          <p class="z">Phaser, TypeScript, Capacitor. Android.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="dziala">
+    <div class="pas">
+    <h2>Działa i można zajrzeć</h2>
+    <article class="praca">
+      <div class="kadr"><img src="images/projekty/brawlmanager.webp" alt="Strona główna bota BrawlManager" width="1200" height="750" loading="lazy"></div>
+      <div class="opis">
+        <h3>BrawlManager</h3>
+        <p>Bot na Discorda dla klanów Brawl Stars. Sprawdza puchary graczy, nadaje role i wysyła raporty aktywności, więc lider nie liczy tego ręcznie.</p>
+        <p class="z">Python, PostgreSQL, własny serwer.</p>
+        <a class="link" href="https://brawlmanager.pl">Otwórz brawlmanager.pl</a>
+      </div>
+    </article>
+    <article class="praca">
+      <div class="kadr"><img src="images/projekty/stolarz-piotr.webp" alt="Strona stolarza ze zdjęciem kuchni na wymiar" width="1200" height="750" loading="lazy"></div>
+      <div class="opis">
+        <h3>Stolarz Piotr</h3>
+        <p>Strona stolarni mojego taty. Pokazuje jego kuchnie, szafy i zabudowy na prawdziwych zdjęciach i ułatwia kontakt.</p>
+        <p class="z">HTML, CSS, JavaScript, PHP.</p>
+        <a class="link" href="https://stolarzpiotr.pl">Otwórz stolarzpiotr.pl</a>
+      </div>
+    </article>
+    <article class="praca">
+      <div class="kadr"><img src="images/projekty/zalap-matme.webp" alt="Strona Załap Matmę z listą klas" width="1200" height="750" loading="lazy"></div>
+      <div class="opis">
+        <h3>Załap Matmę</h3>
+        <p>Matematyka wyjaśniona krok po kroku, od zerówki do ósmej klasy. Uczę matematyki i zrobiłem ją najpierw dla swoich uczniów.</p>
+        <p class="z">Astro.</p>
+        <a class="link" href="https://xpawelek06.github.io/zalapmatme/">Otwórz Załap Matmę</a>
+      </div>
+    </article>
+    </div>
+  </section>
+
+  <section class="reszta">
+    <div class="pas">
+    <div class="grupa">
+      <h2>Aplikacje</h2>
+      <ul>
+        <li><h3><a href="https://github.com/xPawelek06/MeetingReminder">MeetingReminder</a></h3><p>Przypomina tacie o spotkaniach z klientami. Z treści SMS-a wyciąga adres i codziennie pokazuje listę spotkań, które jeszcze się nie odbyły.</p><p class="z">React Native, FastAPI, PostgreSQL. Działa.</p></li>
+        <li><h3>Vivoro</h3><p>Paliwo, waga, kalorie i finanse w jednej aplikacji, z wykresami.</p><p class="z">React Native, FastAPI. W budowie.</p></li>
+        <li><h3>RateFox</h3><p>Porównywarka cen gier ze Steama, Epica, GOG, Xboxa i Nintendo.</p><p class="z">FastAPI. W budowie.</p></li>
+        <li><h3>Waga i Plan treningowy</h3><p>Dwie małe aplikacje, z których sam korzystam: dziennik wagi i plan na siłownię.</p><p class="z">JavaScript, FastAPI, PostgreSQL. Działają.</p></li>
+        <li><h3>CV-Maker</h3><p>Kreator CV z podglądem na żywo i 15 szablonami.</p><p class="z">FastAPI. Wstrzymany.</p></li>
+      </ul>
+    </div>
+    <div class="grupa">
+      <h2>Gry na później</h2>
+      <ul>
+        <li><h3>MergeKeep</h3><p>Łączysz jednostki w coraz silniejsze, a one pracują także wtedy, gdy nie grasz.</p><p class="z">Phaser, TypeScript. Wstrzymana.</p></li>
+        <li><h3>Dragon Fort</h3><p>Potwory kontra zamek na czterech torach.</p><p class="z">Godot. Wstrzymana.</p></li>
+      </ul>
+    </div>
+    <div class="grupa">
+      <h2>YouTube</h2>
+      <ul>
+        <li><h3><a href="https://www.youtube.com/@SleepNoiseHQSounds">SleepNoise</a></h3><p>Dziesięciogodzinne nagrania brązowego szumu do spania. Nowy film w każdy wtorek.</p></li>
+        <li><h3><a href="https://www.youtube.com/@HistorieZKrwiIKosci">Historie z krwi i kości</a></h3><p>Krótkie historie, które robię z przyjacielem. Kanał zaczęliśmy w maju 2026.</p></li>
+      </ul>
+    </div>
+    <div class="grupa">
+      <h2>Od tego zaczynałem</h2>
+      <ul>
+        <li><h3><a href="https://github.com/xPawelek06/CheckerWeather">CheckerWeather</a></h3><p>Bot na Discorda z prognozą pogody, zrobiony na praktykach.</p><p class="z">Python</p></li>
+        <li><h3><a href="https://github.com/xPawelek06/System-Aleksandria">System Aleksandria</a></h3><p>Symulator biblioteki: dodawanie, wypożyczanie i zwroty książek.</p><p class="z">Java</p></li>
+        <li><h3><a href="https://github.com/xPawelek06/VendingMachine">Automat z kawą</a></h3><p>Program, który przyjmuje pieniądze, robi kawę i wydaje resztę.</p><p class="z">Java</p></li>
+        <li><h3><a href="https://github.com/xPawelek06/StudyAssistant">Study Assistant</a></h3><p>Projekt, na którym uczyłem się TypeScriptu i Next.js.</p><p class="z">TypeScript</p></li>
+      </ul>
+    </div>
+    </div>
+  </section>
+</main>
+
+<section class="ja-sekcja" id="o-mnie">
+  <div class="pas">
+    <h2>O mnie</h2>
+    <div>
+      <p>Mieszkam w Łapach i jestem na pierwszym roku informatyki na Politechnice Białostockiej. Wcześniej skończyłem I Liceum Ogólnokształcące im. Adama Mickiewicza w Łapach.</p>
+      <p>W czerwcu 2026 byłem na praktykach w MLJAR. Tam powstały pierwsza wersja tej strony i bot pogodowy CheckerWeather.</p>
+      <p>Piszę głównie w Pythonie i JavaScripcie. Dużo pracuję z narzędziami AI: wymyślam, co ma powstać, sprawdzam i poprawiam, a przy okazji uczę się, jak to działa od środka. Chcę zostać programistą fullstack.</p>
+      <p>Poza komputerem biegam, trenuję siłowo i jeżdżę na rowerze. Półmaraton przebiegłem w 1:50:49.</p>
+    </div>
   </div>
 </section>
 
-<section id="hobby" style="color: white; text-align: center; font-family: sans-serif">
-  <h1 style="margin-top: 100px">Hobby</h1>
-
-  <div class="kontener-hobby">
-    <figure class="hobby-item">
-      <img src="images/programowanie.png" alt="programowanie" class="zdjecie-hobby">
-      <h4>Programowanie</h4>
-      <p>Języki, których się uczę:</p>
-      <p>● Python</p>
-      <p>● Java</p>
-    </figure>
-
-    <figure class="hobby-item">
-      <img src="images/bieganie.png" alt="bieganie" class="zdjecie-hobby">
-      <h4>Bieganie</h4>
-      <p>Sukcesy:</p>
-      <p>● Półmaraton: 1h50min49sec</p>
-      <p>● Bieg Kikolskiego(5km): 21min</p>
-    </figure>
-
-    <figure class="hobby-item">
-      <img src="images/rower.png" alt="jazda na rowerze" class="zdjecie-hobby">
-      <h4>Jazda na rowerze</h4>
-      <p>● Nadłuższy dystans: ok. 70km</p>
-    </figure>
-  </div>
-</section>
-
-<section id="o-mnie">
-  <div class="kontener-opisu">
-    <h1 style="margin-top: 100px">O mnie</h1>
-    <h4>Mam 20 lat</h4>
-    <h4>Miejsce zamieszkania: Łapy</h4>
-    <h4>Ukończona szkoła: I Liceum Ogólnokształcące im. Adama Mickiewicza w Łapach</h4>
-    <h4>Plany na studia: Politechnika Białostocka</h4>
-    <h4>• Kierunek: informatyka lub data science</h4>
-    <h4>• W ostateczności kierunek: Ekonomia na Uniwersytecie Białostockim</h4>
-  </div>
-</section>
-
-<footer class="stopka">
-  <div class="stopka-kontent">
-    <p>&copy; 2026 Paweł Łapiński. Wszystkie prawa zastrzeżone.</p>
-
-    <div class="social-links">
-      <a href="https://github.com/xPawelek06" target="_blank" class="github-link" title="Mój GitHub">
-      <i class="fa-brands fa-github"></i>
-      </a>
-
-      <a href="https://www.linkedin.com/in/pawe%C5%82-%C5%82api%C5%84ski-a12720413/" target="_blank" class="linkedin-link" title="Mój LinkedIn">
-        <i class="fa-brands fa-linkedin"></i>
-      </a>
+<footer class="kontakt" id="kontakt">
+  <div class="pas">
+    <h2>Masz pytanie albo pomysł?</h2>
+    <p>Najłatwiej złapać mnie na LinkedInie.</p>
+    <a class="guzik" href="https://www.linkedin.com/in/pawe%C5%82-%C5%82api%C5%84ski-a12720413/">Napisz do mnie na LinkedInie</a>
+    <div class="stopka">
+      <span>© 2026 Paweł Łapiński</span>
+      <a href="https://github.com/xPawelek06">GitHub</a>
+      <a href="/vitranight/privacy/">Polityka prywatności Vitranight</a>
     </div>
   </div>
 </footer>
