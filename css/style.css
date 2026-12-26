@@ -38,6 +38,7 @@ a:focus-visible{outline:3px solid var(--zboze);outline-offset:4px;border-radius:
 .guzik{display:inline-block;margin-top:36px;background:var(--zboze);color:var(--noc);font-weight:700;text-decoration:none;padding:15px 26px;border-radius:6px}
 .guzik:hover{background:#f0c26b}
 .kopiuj{margin:36px 0 0 12px;background:none;color:#fff;border:1px solid #6d7a94;border-radius:6px;padding:14px 22px;font:inherit;cursor:pointer}
+@media(max-width:480px){.kopiuj{display:block;margin:14px 0 0}.kopiuj[hidden]{display:none}}
 .kopiuj:hover{border-color:#fff}
 .kopiuj:focus-visible{outline:3px solid var(--zboze);outline-offset:4px}
 [tabindex="-1"]:focus{outline:0}
