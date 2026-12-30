@@ -50,6 +50,7 @@ a:focus-visible{outline:3px solid var(--zboze);outline-offset:4px;border-radius:
 .stan{font-weight:700;color:var(--cichy);font-size:1rem;margin-bottom:12px}
 .vitra .stan,.salvora .stan{color:var(--zboze)}
 .vitra p,.salvora p{color:var(--jasny)}
+.vitra .link{display:inline-block;margin-top:20px;font-weight:700;color:#fff}
 .opis .z{font-size:1rem}
 .telefony{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:center}
 .telefony img{border-radius:16px;width:100%}
